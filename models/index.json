@@ -1,0 +1,210 @@
+{
+ "updated": "2026-12-07",
+ "note": "รายชื่อโมเดล 3D ของ PANTERRA — เว็บอ่านไฟล์นี้อัตโนมัติ เพิ่มชิ้นใหม่แล้ว Push ได้เลยไม่ต้อง deploy เว็บ",
+ "models": {
+  "p01": {
+   "file": "p01",
+   "usdz": true
+  },
+  "p02": {
+   "file": "p02",
+   "usdz": true
+  },
+  "p03": {
+   "file": "p03",
+   "usdz": true
+  },
+  "p04": {
+   "file": "p04",
+   "usdz": true
+  },
+  "p05": {
+   "file": "p05",
+   "usdz": true
+  },
+  "p06": {
+   "file": "p06",
+   "usdz": true
+  },
+  "p07": {
+   "file": "p07",
+   "usdz": true
+  },
+  "p08": {
+   "file": "p08",
+   "usdz": true
+  },
+  "p09": {
+   "file": "p09",
+   "usdz": true
+  },
+  "p10": {
+   "file": "p10",
+   "usdz": true
+  },
+  "p11": {
+   "file": "p11",
+   "usdz": true
+  },
+  "p12": {
+   "file": "p12",
+   "usdz": true
+  },
+  "p13": {
+   "file": "p13",
+   "usdz": true
+  },
+  "p14": {
+   "file": "p14",
+   "usdz": true
+  },
+  "p15": {
+   "file": "p15",
+   "usdz": true
+  },
+  "p16": {
+   "file": "p16",
+   "usdz": true
+  },
+  "p17": {
+   "file": "p17",
+   "usdz": true
+  },
+  "p18": {
+   "file": "p18",
+   "usdz": true
+  },
+  "p19": {
+   "file": "p19",
+   "usdz": true
+  },
+  "p20": {
+   "file": "p20",
+   "usdz": true
+  },
+  "p21": {
+   "file": "p21-mixer",
+   "usdz": true
+  },
+  "p22": {
+   "file": "p22",
+   "usdz": true
+  },
+  "p23": {
+   "file": "p23",
+   "usdz": true
+  },
+  "p24": {
+   "file": "p24",
+   "usdz": true
+  },
+  "p25": {
+   "file": "p25",
+   "usdz": true
+  },
+  "p26": {
+   "file": "p26",
+   "usdz": true
+  },
+  "p27": {
+   "file": "p27",
+   "usdz": true
+  },
+  "p28": {
+   "file": "p28",
+   "usdz": true
+  },
+  "p29": {
+   "file": "p29",
+   "usdz": true
+  },
+  "p30": {
+   "file": "p30",
+   "usdz": true
+  },
+  "p31": {
+   "file": "p31",
+   "usdz": true
+  },
+  "p32": {
+   "file": "p32",
+   "usdz": true
+  },
+  "p33": {
+   "file": "p33",
+   "usdz": true
+  },
+  "p34": {
+   "file": "p34",
+   "usdz": true
+  },
+  "p35": {
+   "file": "p35",
+   "usdz": true
+  },
+  "p36": {
+   "file": "p36",
+   "usdz": true
+  },
+  "p37": {
+   "file": "p37",
+   "usdz": true
+  },
+  "p38": {
+   "file": "p38",
+   "usdz": true
+  },
+  "p39": {
+   "file": "p39",
+   "usdz": true
+  },
+  "p40": {
+   "file": "p40",
+   "usdz": true
+  },
+  "p41": {
+   "file": "p41",
+   "usdz": true
+  },
+  "p42": {
+   "file": "p42",
+   "usdz": true
+  },
+  "p43": {
+   "file": "p43",
+   "usdz": true
+  },
+  "p44": {
+   "file": "p44",
+   "usdz": true
+  },
+  "p45": {
+   "file": "p45",
+   "usdz": true
+  },
+  "p46": {
+   "file": "p46",
+   "usdz": true
+  },
+  "p47": {
+   "file": "p47",
+   "usdz": true
+  },
+  "p48": {
+   "file": "p48",
+   "usdz": true
+  },
+  "p49": {
+   "file": "p49",
+   "usdz": true
+  },
+  "p50": {
+   "file": "p50",
+   "usdz": true
+  },
+  "p51": {
+   "file": "p51",
+   "usdz": true
+  }
+ }
+}
