@@ -1,261 +1,261 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-22",
  "note": "รายชื่อโมเดล 3D ของ PANTERRA — เว็บอ่านไฟล์นี้อัตโนมัติ เพิ่มชิ้นใหม่แล้ว Push ได้เลยไม่ต้อง deploy เว็บ",
  "models": {
   "p01": {
    "file": "p01",
    "usdz": true,
-   "v": "2197b9a3"
+   "v": "93b3d5a0"
   },
   "p02": {
    "file": "p02",
    "usdz": true,
-   "v": "a632a596"
+   "v": "edd23086"
   },
   "p03": {
    "file": "p03",
    "usdz": true,
-   "v": "3a73afa7"
+   "v": "792ee22c"
   },
   "p04": {
    "file": "p04",
    "usdz": true,
-   "v": "35950f8d"
+   "v": "ab10693d"
   },
   "p05": {
    "file": "p05",
    "usdz": true,
-   "v": "6c8d74ef"
+   "v": "8fb12998"
   },
   "p06": {
    "file": "p06",
    "usdz": true,
-   "v": "3fb01784"
+   "v": "0a22c399"
   },
   "p07": {
    "file": "p07",
    "usdz": true,
-   "v": "d36b4d90"
+   "v": "6660d7be"
   },
   "p08": {
    "file": "p08",
    "usdz": true,
-   "v": "25e3c942"
+   "v": "a5e895c4"
   },
   "p09": {
    "file": "p09",
    "usdz": true,
-   "v": "c26a8e40"
+   "v": "ab1b87fa"
   },
   "p10": {
    "file": "p10",
    "usdz": true,
-   "v": "7d2c28bc"
+   "v": "e635f1eb"
   },
   "p11": {
    "file": "p11",
    "usdz": true,
-   "v": "fe6bbc2d"
+   "v": "2c958509"
   },
   "p12": {
    "file": "p12",
    "usdz": true,
-   "v": "d9897213"
+   "v": "3e42bd39"
   },
   "p13": {
    "file": "p13",
    "usdz": true,
-   "v": "003eda3b"
+   "v": "348c098e"
   },
   "p14": {
    "file": "p14",
    "usdz": true,
-   "v": "9420b35d"
+   "v": "67d19539"
   },
   "p15": {
    "file": "p15",
    "usdz": true,
-   "v": "dc68a161"
+   "v": "6dee4cf5"
   },
   "p16": {
    "file": "p16",
    "usdz": true,
-   "v": "d6e9e324"
+   "v": "c3d4e94c"
   },
   "p17": {
    "file": "p17",
    "usdz": true,
-   "v": "6371c37d"
+   "v": "49512f2e"
   },
   "p18": {
    "file": "p18",
    "usdz": true,
-   "v": "ecdf7353"
+   "v": "87127846"
   },
   "p19": {
    "file": "p19",
    "usdz": true,
-   "v": "4be2a47f"
+   "v": "4bd1900f"
   },
   "p20": {
    "file": "p20",
    "usdz": true,
-   "v": "f9da7d9e"
+   "v": "a72a4da9"
   },
   "p21": {
    "file": "p21-mixer",
    "usdz": true,
-   "v": "5ba78df6"
+   "v": "9e80ddce"
   },
   "p22": {
    "file": "p22",
    "usdz": true,
-   "v": "5a468619"
+   "v": "3b89b7cb"
   },
   "p23": {
    "file": "p23",
    "usdz": true,
-   "v": "a13babc3"
+   "v": "785c7163"
   },
   "p24": {
    "file": "p24",
    "usdz": true,
-   "v": "33aafff3"
+   "v": "b01cf2c0"
   },
   "p25": {
    "file": "p25",
    "usdz": true,
-   "v": "575d966c"
+   "v": "23bd134e"
   },
   "p26": {
    "file": "p26",
    "usdz": true,
-   "v": "3e307326"
+   "v": "c0e5d947"
   },
   "p27": {
    "file": "p27",
    "usdz": true,
-   "v": "417911ae"
+   "v": "17891e42"
   },
   "p28": {
    "file": "p28",
    "usdz": true,
-   "v": "2bebff49"
+   "v": "155aa76b"
   },
   "p29": {
    "file": "p29",
    "usdz": true,
-   "v": "fb5ba44f"
+   "v": "0334d3d5"
   },
   "p30": {
    "file": "p30",
    "usdz": true,
-   "v": "34fa04ac"
+   "v": "a2bc1a19"
   },
   "p31": {
    "file": "p31",
    "usdz": true,
-   "v": "da2d45f2"
+   "v": "92bfb895"
   },
   "p32": {
    "file": "p32",
    "usdz": true,
-   "v": "dd574671"
+   "v": "ad9b9dea"
   },
   "p33": {
    "file": "p33",
    "usdz": true,
-   "v": "73fc6adf"
+   "v": "6be9dd25"
   },
   "p34": {
    "file": "p34",
    "usdz": true,
-   "v": "adc625c2"
+   "v": "088cb1d5"
   },
   "p35": {
    "file": "p35",
    "usdz": true,
-   "v": "c4d966f3"
+   "v": "3dd6dba2"
   },
   "p36": {
    "file": "p36",
    "usdz": true,
-   "v": "eb72c8fc"
+   "v": "945c25e9"
   },
   "p37": {
    "file": "p37",
    "usdz": true,
-   "v": "3fa2ef9d"
+   "v": "ea018290"
   },
   "p38": {
    "file": "p38",
    "usdz": true,
-   "v": "1ade8950"
+   "v": "cbdeb3d3"
   },
   "p39": {
    "file": "p39",
    "usdz": true,
-   "v": "5cbce192"
+   "v": "27669e63"
   },
   "p40": {
    "file": "p40",
    "usdz": true,
-   "v": "01443eaa"
+   "v": "84f0f289"
   },
   "p41": {
    "file": "p41",
    "usdz": true,
-   "v": "f215b607"
+   "v": "8742ec7e"
   },
   "p42": {
    "file": "p42",
    "usdz": true,
-   "v": "542065c2"
+   "v": "afc5d3c0"
   },
   "p43": {
    "file": "p43",
    "usdz": true,
-   "v": "f6cbc0bd"
+   "v": "a04cc941"
   },
   "p44": {
    "file": "p44",
    "usdz": true,
-   "v": "10483689"
+   "v": "cefe4205"
   },
   "p45": {
    "file": "p45",
    "usdz": true,
-   "v": "c7e7a350"
+   "v": "39996f55"
   },
   "p46": {
    "file": "p46",
    "usdz": true,
-   "v": "a352d26c"
+   "v": "ab1949d5"
   },
   "p47": {
    "file": "p47",
    "usdz": true,
-   "v": "6436fc06"
+   "v": "dd7a85cf"
   },
   "p48": {
    "file": "p48",
    "usdz": true,
-   "v": "21fd8935"
+   "v": "b56813fd"
   },
   "p49": {
    "file": "p49",
    "usdz": true,
-   "v": "dc2c63c4"
+   "v": "b4d86c6a"
   },
   "p50": {
    "file": "p50",
    "usdz": true,
-   "v": "c6650a00"
+   "v": "efd63aa6"
   },
   "p51": {
    "file": "p51",
    "usdz": true,
-   "v": "85165165"
+   "v": "9ab7c436"
   }
  }
 }
